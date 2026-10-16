@@ -35,8 +35,13 @@ Here is the complete step-by-step process.
 
 ### Step 1: Download or Clone the Repository
 * **Method A: Use Git**    
-Open your command prompt or terminal and run the clone command followed by the repository URL: 
+Open your command prompt or terminal and run the clone command followed by the repository URL:
 
+  * Move into the folder where you want to save the project
+  ```
+  cd path/to/your/folder
+  ```
+  * Clone the repository
   ```bash
   git clone https://github.com
   ```
