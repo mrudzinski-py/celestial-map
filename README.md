@@ -29,52 +29,49 @@ Moon phases: these are approximate, image-based phase classifications rather tha
 
 ## Installation & Setup
 
-Follow these steps to set up and run the program on your local machine.
+To install and run a Python program from a GitHub repository, you need to copy the project files to your machine, set up its environment, install its dependencies, and execute the main entry file.
+Here is the complete step-by-step process.  
 
-### Prerequisites
-Make sure you have **Python 3.10 or higher** installed on your system (recommended due to modern dependency versions). You can check your version by running:
-```bash
-python --version
-```
+### Step 1: Download or Clone the Repository
+* **Method A: Use Git**    
+Open your command prompt or terminal and run the clone command followed by the repository URL: 
 
-### Step 1: Clone the Repository
-Clone this repository to your local machine using [Git](https://git-scm.com/):
-```bash
-git clone https://github.com](https://github.com/mrudzinski-py/celestial-map-mercator-projection/tree/main
-cd your-repo-name
-```
-
-### Step 2: Create a Virtual Environment (Recommended)
-Isolated environments keep your global Python installation clean. Create and activate one by running:
-
-* **On macOS/Linux:**
   ```bash
-  python3 -m venv venv
-  source venv/bin/activate
+  git clone https://github.com
   ```
-* **On Windows (Command Prompt):**
-  ```cmd
-  python -m venv venv
-  venv\Scripts\activate
-  ```
-* **On Windows (PowerShell):**
-  ```powershell
-  python -m venv venv
-  .\venv\Scripts\Activate.ps1
-  ```
+* **Method B: Download ZIP**
+Go to the repository page on GitHub, click the green **Code** button, and select **Download ZIP**. Once downloaded, extract the ZIP file into a folder on your computer
 
-### Step 3: Install Dependencies
+### Step 2: Navigate into the Project Folder
+Open your terminal or command prompt, and use the cd command to enter the downloaded project directory:
+
+ ```bash
+ cd repository-name   
+ ```
+
+### Step 3: Set Up a Virtual Environment (Optional but Recommended)
+Isolated environments keep your global Python installation clean.
+
+* **Create the environment:**
+  
+  ``` bash  
+  python -m venv venv
+  ```
+### Step 4: Install the Required Dependencies
+
 Install all required libraries (such as Skyfield, Matplotlib, Astropy, and Cartopy) directly from the `requirements.txt` file:
+
 ```bash
 pip install -r requirements.txt
 ```
+
 > [!TIP]
 > Because **Cartopy** relies on C-libraries (like Proj and GEOS) for map projections, installing it via pip on Windows or
 > macOS can sometimes throw compiler errors if the system lacks those libraries.</br>
 > If you run into issues installing `cartopy` via pip, we recommend installing the pre-compiled binary wheel or using a
 > `conda` environment.
 
-### Step 4: Run the Application
+### Step 5: Run the Application
 Execute the main script to launch the application:
 ```bash
 python main.py
