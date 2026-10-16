@@ -57,6 +57,11 @@ Isolated environments keep your global Python installation clean.
   ``` bash  
   python -m venv venv
   ```
+* **Activate it:**
+  * **Windows:**  ```venv\Scripts\activate```
+  * **Mac/Linux:**  ```source venv/bin/activate```
+
+  
 ### Step 4: Install the Required Dependencies
 
 Install all required libraries (such as Skyfield, Matplotlib, Astropy, and Cartopy) directly from the `requirements.txt` file:
