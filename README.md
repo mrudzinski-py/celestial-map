@@ -43,7 +43,7 @@ Open your command prompt or terminal and run the clone command followed by the r
   ```
   * Clone the repository
   ```bash
-  git clone https://github.com
+  git clone https://github.com/mrudzinski-py/celestial-map-mercator-projection.git
   ```
 * **Method B: Download ZIP**
 Go to the repository page on GitHub, click the green **Code** button, and select **Download ZIP**. Once downloaded, extract the ZIP file into a folder on your computer
@@ -52,7 +52,7 @@ Go to the repository page on GitHub, click the green **Code** button, and select
 Open your terminal or command prompt, and use the cd command to enter the downloaded project directory:
 
  ```bash
- cd repository-name   
+ cd celestial-map-mercator-projection   
  ```
 
 ### Step 3: Set Up a Virtual Environment (Optional but Recommended)
