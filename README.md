@@ -1,4 +1,5 @@
-# celestial-map-mercator-projection[![Python Compatibility](https://img.shields.io/badge/version-1.0-blue.svg)]()
+# celestial-map-mercator-projection
+[![Python Compatibility](https://img.shields.io/badge/version-1.0-blue.svg)]()
 [![Python Compatibility](https://img.shields.io/badge/python-3.12%2B-orange.svg)](https://www.python.org/)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/mrudzinski-py/celestial-map-mercator-projection/blob/main/LICENSE)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.10397192.svg)](https://doi.org/10.5281/zenodo.10397192)
