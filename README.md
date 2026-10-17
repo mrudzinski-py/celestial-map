@@ -27,7 +27,7 @@ This program is intended primarily for educational and visualization purposes an
 
 Moon phases: these are approximate, image-based phase classifications rather than exact times of the principal lunar phases.
 
-## Installation & Setup
+## Installation & Setup (Windows)
 
 To install and run a Python program from a GitHub repository, you need to copy the project files to your machine, set up its environment, install its dependencies, and execute the main entry file.
 Here is the complete step-by-step process.  
@@ -50,7 +50,9 @@ Go to the repository page on GitHub, click the green **Code** button, and select
 ### Step 2: Navigate into the Project Folder
 Use the cd command to enter the downloaded project directory:
 
- ```cd path/to/your/folder/celestial-map-mercator-projection   ```
+ ```cd celestial-map-mercator-projection```
+ 
+Windows users should substitute their actual directory paths.
 
 ### Step 3: Set Up a Virtual Environment (Optional but Recommended)
 Isolated environments keep your global Python installation clean.
@@ -59,9 +61,11 @@ Isolated environments keep your global Python installation clean.
   
   ```python -m venv venv```
   
-* **Activate it (Windows):**
+* **Activate it:**
   
   ```venv\Scripts\activate```
+
+Windows PowerShell users may need ```venv\Scripts\Activate.ps1```, subject to their execution policy.
   
 ### Step 4: Install the Required Dependencies
 
