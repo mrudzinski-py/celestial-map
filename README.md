@@ -49,10 +49,10 @@ Open your command prompt or terminal and run the clone command followed by the r
 Go to the repository page on GitHub, click the green **Code** button, and select **Download ZIP**. Once downloaded, extract the ZIP file into a folder on your computer
 
 ### Step 2: Navigate into the Project Folder
-Open your terminal or command prompt, and use the cd command to enter the downloaded project directory:
+Use the cd command to enter the downloaded project directory:
 
  ```bash
- cd celestial-map-mercator-projection   
+ cd path/to/your/folder/celestial-map-mercator-projection   
  ```
 
 ### Step 3: Set Up a Virtual Environment (Optional but Recommended)
