@@ -6,10 +6,9 @@
 
 # Python Celestial Map
 
-This script generates a nearly all-sky map using a Mercator projection via `Cartopy` and `Matplotlib`. Bounded between -75° and +75° declination, it visualizes roughly 96.6% of the celestial sphere. Stellar data are sourced from the `Yale Bright Star Catalogue`, with naked-eye stars plotted alongside the calculated positions of the Sun, Moon, and planets.
+This script generates a nearly all-sky map using a Mercator projection via `Cartopy` and `Matplotlib`. Bounded between -75° and +75° declination, it visualizes roughly 96.6% of the celestial sphere. Stellar data are sourced from the `Yale Bright Star Catalogue`, with naked-eye stars plotted alongside the calculated positions of the Sun, Moon, and planets. Developed and tested on Windows with Python 3.12.10 at a screen resolution of 1920 × 1080.
 
-<img width="1401" height="975" alt="Screenshot 2026-10-12 205604" src="https://github.com/user-attachments/assets/83357949-46f0-4a32-8467-01baeeab0339" />
-
+<img width="1401" height="975" alt="Screenshot 2026-10-12 205604" src="https://github.com/user-attachments/assets/83357949-46f0-4a32-8467-01baeeab0339" />  
 
 ## Key Features Displayed:
 * Stars and constellations
@@ -24,7 +23,7 @@ Requirements are listed in [requirements.txt](https://github.com/mrudzinski-py/c
 This program is intended primarily for educational and visualization purposes and should not be considered a high-precision astrometric package.</br>
 
 >[!IMPORTANT]
->This app is designed only for `1920 x 1080` resolution. Users with different screens might have trouble using it.</br>
+>The application layout is currently optimized for a screen resolution of **1920 × 1080**. Other resolutions have not been fully tested and may cause display or layout issues.</br>
 
 Moon phases: these are approximate, image-based phase classifications rather than exact times of the principal lunar phases.
 
@@ -34,59 +33,52 @@ To install and run a Python program from a GitHub repository, you need to copy t
 Here is the complete step-by-step process.  
 
 ### Step 1: Download or Clone the Repository
-* **Method A: Use Git**    
-Open your command prompt or terminal and run the clone command followed by the repository URL:
 
+* **Method A: Use Git** 
+    Open your command prompt or terminal and run the clone command followed by the repository URL:  
   * Move into the folder where you want to save the project
-  ```
-  cd path/to/your/folder
-  ```
+    
+  ```cd path/to/your/folder```
+  
   * Clone the repository
-  ```bash
-  git clone https://github.com/mrudzinski-py/celestial-map-mercator-projection.git
-  ```
+   
+  ```git clone https://github.com/mrudzinski-py/celestial-map-mercator-projection.git```
+
 * **Method B: Download ZIP**
 Go to the repository page on GitHub, click the green **Code** button, and select **Download ZIP**. Once downloaded, extract the ZIP file into a folder on your computer
 
 ### Step 2: Navigate into the Project Folder
 Use the cd command to enter the downloaded project directory:
 
- ```bash
- cd path/to/your/folder/celestial-map-mercator-projection   
- ```
+ ```cd path/to/your/folder/celestial-map-mercator-projection   ```
 
 ### Step 3: Set Up a Virtual Environment (Optional but Recommended)
 Isolated environments keep your global Python installation clean.
 
 * **Create the environment:**
   
-  ``` bash  
-  python -m venv venv
-  ```
-* **Activate it:**
-  * **Windows:**  ```venv\Scripts\activate```
-  * **Mac/Linux:**  ```source venv/bin/activate```
-
+  ```python -m venv venv```
+  
+* **Activate it (Windows):**
+  
+  ```venv\Scripts\activate```
   
 ### Step 4: Install the Required Dependencies
 
 Install all required libraries (such as Skyfield, Matplotlib, Astropy, and Cartopy) directly from the `requirements.txt` file:
 
-```bash
-pip install -r requirements.txt
-```
+```pip install -r requirements.txt```
 
 > [!TIP]
-> Because **Cartopy** relies on C-libraries (like Proj and GEOS) for map projections, installing it via pip on Windows or
-> macOS can sometimes throw compiler errors if the system lacks those libraries.</br>
+> Because **Cartopy** relies on C-libraries (like Proj and GEOS) for map projections, installing it via pip on Windows can sometimes throw compiler errors if the system lacks those libraries.</br>
 > If you run into issues installing `cartopy` via pip, we recommend installing the pre-compiled binary wheel or using a
 > `conda` environment.
 
 ### Step 5: Run the Application
 Execute the main script to launch the application:
-```bash
-python main.py
-```
+
+```python main.py```
+
 > [!NOTE]  
 > On your very first launch, the `Skyfield` library will automatically download the planetary ephemeris file (`de421.bsp`) into your configured ephemeris folder. This download is roughly 16 MB and happens only once; subsequent launches will load the local file instantly.
 
@@ -96,7 +88,7 @@ python main.py
 * **[Skyfield](https://rhodesmill.org/skyfield/)** – astronomical ephemeris and coordinate calculations.  
   Special thanks to `Brandon Rhodes` and the `Skyfield` contributors for making professional-grade astronomical        calculations accessible through Python.
 * **[Astropy](https://www.astropy.org/)** – astronomical coordinate transformations
-* **[Cartopy](https://scitools.org.uk)** - used to handle geospatial data processing, map projections, and rendering the celestial/sky chart visualizations.
+* **[Cartopy](https://scitools.org.uk)** - celestial map projection and coordinate transformations for plotting.
 * **[NumPy](https://numpy.org/)** - numerical calculations
 * **[Pandas](https://pandas.pydata.org/)** - used for loading, filtering, and processing stellar catalog data
 * **[Matplotlib](https://matplotlib.org/)** - visualization
@@ -129,7 +121,8 @@ The Python source code in this project is licensed under the  [MIT License](LICE
 
 The original third-party data files retain their
 respective licenses. In particular, ConstellationLines.dat is Copyright © 2005–2023 Marc van der Sluys and is licensed under
-CC BY-SA 4.0; the IAU source material used for const_boundaries.txt is provided under CC BY 4.0.  
+CC BY-SA 4.0.  
+The IAU source material used for const_boundaries.txt is provided under CC BY 4.0.    
 See the Acknowledgements & Data Credits section above.
 
 
