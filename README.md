@@ -29,7 +29,6 @@ Moon phases: these are approximate, image-based phase classifications rather tha
 
 ## Installation & Setup (Windows)
 
-To install and run a Python program from a GitHub repository, you need to copy the project files to your machine, set up its environment, install its dependencies, and execute the main entry file.
 Here is the complete step-by-step process.  
 
 ### Step 1: Download or Clone the Repository
