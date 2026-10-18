@@ -34,7 +34,8 @@ Moon phases: these are approximate, image-based phase classifications rather tha
 
 ### Step 1: Download or Clone the Repository
 
-* **Method A: Use Git** 
+* **Method A: Use Git**
+   
     Open your command prompt or terminal and run the clone command followed by the repository URL:  
   * Move into the folder where you want to save the project
     
@@ -45,6 +46,7 @@ Moon phases: these are approximate, image-based phase classifications rather tha
   ```git clone https://github.com/mrudzinski-py/celestial-map-mercator-projection.git```
 
 * **Method B: Download ZIP**
+ 
 Go to the repository page on GitHub, click the green **Code** button, and select **Download ZIP**. Once downloaded, extract the ZIP file into a folder on your computer
 
 ### Step 2: Navigate into the Project Folder
