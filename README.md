@@ -47,7 +47,7 @@ Moon phases: these are approximate, image-based phase classifications rather tha
 
 * **Method B: Download ZIP**
  
-Go to the repository page on GitHub, click the green **Code** button, and select **Download ZIP**. Once downloaded, extract the ZIP file into a folder on your computer
+    Go to the repository page on GitHub, click the green **Code** button, and select **Download ZIP**. Once downloaded, extract the ZIP file into a folder on your computer
 
 ### Step 2: Navigate into the Project Folder
 Use the cd command to enter the downloaded project directory:
