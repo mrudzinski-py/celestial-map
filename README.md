@@ -39,7 +39,7 @@ Moon phases: these are approximate, image-based phase classifications rather tha
     
   ```cd path/to/your/folder```
   
-  * Clone the repository
+  * Clone this repository to your local machine using [Git](https://git-scm.com/)
    
   ```git clone https://github.com/mrudzinski-py/celestial-map-mercator-projection.git```
 
