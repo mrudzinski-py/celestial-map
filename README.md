@@ -29,7 +29,7 @@ Moon phases: these are approximate, image-based phase classifications rather tha
 
 ## Installation & Setup (Windows)
 
-Here is the complete step-by-step process.  
+**Here is the complete step-by-step process:**  
 
 ### Step 1: Download or Clone the Repository
 
@@ -87,7 +87,7 @@ Execute the main script to launch the application:
 
 ## Acknowledgements & Data Credits
 
-**This project uses**
+**This project uses:**
 * **[Skyfield](https://rhodesmill.org/skyfield/)** – astronomical ephemeris and coordinate calculations.  
   Special thanks to `Brandon Rhodes` and the `Skyfield` contributors for making professional-grade astronomical        calculations accessible through Python.
 * **[Astropy](https://www.astropy.org/)** – astronomical coordinate transformations
