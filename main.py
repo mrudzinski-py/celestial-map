@@ -1571,7 +1571,7 @@ def main():
     root.destroy()
 
     # Set window size
-    fh = sh / 117
+    fh = sh / 120
     fw = fh * 1.5554
 
     # Window size in pixels
@@ -1588,7 +1588,7 @@ def main():
 
     # Window position
     hc = int((sw - fw1) / 2)    
-    vc = int((sh - fh1) / 10)
+    vc = int((sh - fh1) / 6)
     hwc = f"+{+hc}+{+vc}"
 
     try:
