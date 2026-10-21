@@ -1572,7 +1572,7 @@ def main():
 
     # Set window size
     fh = sh / 120
-    fw = fh * 1.54
+    fw = fh * 1.55
 
     # Window size in pixels
     fw1 = int(fw * 100)
