@@ -21,7 +21,8 @@ This script generates a nearly all-sky map using a Mercator projection via `Cart
 Requirements are listed in [requirements.txt](https://github.com/mrudzinski-py/celestial-map-mercator-projection/blob/main/requirements.txt)
 
 ## Accuracy / Limitations
-This program is intended primarily for educational and visualization purposes and should not be considered a high-precision astrometric package.</br>
+This program is intended primarily for educational and visualization purposes and should not be considered a high-precision astrometric package.  
+The Mercator projection preserves local angles but introduces increasing scale and area distortion toward the celestial poles.
 
 >[!IMPORTANT]
 >The application layout is currently optimized for a screen resolution of **1920 × 1080**. Other resolutions have not been fully tested and may cause display or layout issues.</br>
