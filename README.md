@@ -1,8 +1,7 @@
-# celestial-map-mercator-projection
+# celestial-map
 [![Python Compatibility](https://img.shields.io/badge/version-1.0-blue.svg)]()
 [![Python Compatibility](https://img.shields.io/badge/python-3.12%2B-orange.svg)](https://www.python.org/)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/mrudzinski-py/celestial-map-mercator-projection/blob/main/LICENSE)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.10397192.svg)](https://doi.org/10.5281/zenodo.10397192)
 
 # Python Celestial Map
 
@@ -16,6 +15,7 @@ This script generates a nearly all-sky map using a Mercator projection via `Cart
 * Celestial coordinate reference lines (equator, ecliptic, and galactic plane)
 * Deep sky objects (selection)
 * The Sun, Moon, and planets
+* Astronomical data table with coordinates, elongations, magnitudes, distances, and constellation information.
   
 ## Requirements
 Requirements are listed in [requirements.txt](https://github.com/mrudzinski-py/celestial-map-mercator-projection/blob/main/requirements.txt)
