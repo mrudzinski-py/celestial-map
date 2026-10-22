@@ -31,7 +31,7 @@ Moon phases: these are approximate, image-based phase classifications rather tha
 
 ## Installation & Setup (Windows)
 
-**Here is the complete step-by-step process:**  
+Here is the complete step-by-step process:  
 
 ### Step 1: Download or Clone the Repository
 
