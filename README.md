@@ -25,7 +25,7 @@ This program is intended primarily for educational and visualization purposes an
 The Mercator projection preserves local angles but introduces increasing scale and area distortion toward the celestial poles.
 
 >[!IMPORTANT]
->The application layout is currently optimized for a screen resolution of **1920 × 1080**. Other resolutions have not been fully tested and may cause display or layout issues.</br>
+>The application layout is currently optimized for a screen resolution of **1920 × 1080**. Other resolutions have not been fully tested and may cause display or layout issues.
 
 Moon phases: these are approximate, image-based phase classifications rather than exact times of the principal lunar phases.
 
@@ -44,7 +44,7 @@ Here is the complete step-by-step process:
   
   * Clone this repository to your local machine using [Git](https://git-scm.com/)
    
-  ```git clone https://github.com/mrudzinski-py/celestial-map-mercator-projection.git```
+  ```git clone https://github.com/mrudzinski-py/celestial-map.git```
 
 * **Method B: Download ZIP**
  
@@ -53,7 +53,7 @@ Here is the complete step-by-step process:
 ### Step 2: Navigate into the Project Folder
 Use the cd command to enter the downloaded project directory:
 
- ```cd celestial-map-mercator-projection```
+ ```cd celestial-map```
  
 Windows users should substitute their actual directory paths.
 
@@ -77,7 +77,7 @@ Install all required libraries (such as Skyfield, Matplotlib, Astropy, and Carto
 ```pip install -r requirements.txt```
 
 > [!TIP]
-> Because **Cartopy** relies on C-libraries (like Proj and GEOS) for map projections, installing it via pip on Windows can sometimes throw compiler errors if the system lacks those libraries.</br>
+> Because **Cartopy** relies on C-libraries (like Proj and GEOS) for map projections, installing it via pip on Windows can sometimes throw compiler errors if the system lacks those libraries.
 > If you run into issues installing `cartopy` via pip, we recommend installing the pre-compiled binary wheel or using a
 > `conda` environment.
 
@@ -108,7 +108,7 @@ Provides the underlying coordinate, name, and magnitude metadata for the program
 * **Constellation Boundaries:** Based on official data from the [International Astronomical Union (IAU)](https://iau.org), originally delimited by Eugène Delporte in 1930. The data ([The Constellations|IAU](https://iauarchive.eso.org/public/themes/constellations/)) was modified for this program by converting Right Ascension from HMS format (`HH MM SS.ssss`) to Decimal Hours (`HH.hhhh`), and redundant overlapping edge lines were removed to optimize real-time rendering. The IAU source material used for this file is provided under the [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) license.
 
 * **Constellation Line Data** are based on [ConstellationLines](https://github.com/MarcvdSluys/ConstellationLines)
-by Marc van der Sluys.</br> Copyright © 2005–2023 Marc van der Sluys, [hemel.waarnemen.com](https://hemel.waarnemen.com/). 
+by Marc van der Sluys. Copyright © 2005–2023 Marc van der Sluys, [hemel.waarnemen.com](https://hemel.waarnemen.com/). 
 DOI: [10.5281/zenodo.10397192](https://zenodo.org/records/10401591). The data are used under the [Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/) license. The original constellation-line data are used without modification.
 This program reads the BSC/HR star identifiers from the data and handles
 map-projection details, including the 0h/24h right-ascension discontinuity,
