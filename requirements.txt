@@ -4,3 +4,4 @@ numpy==2.3.5
 matplotlib==3.10.8
 cartopy==0.25.0
 pandas==2.3.3
+pillow==12.1.0
