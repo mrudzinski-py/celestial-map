@@ -14,7 +14,7 @@ This script generates a nearly all-sky map using a Mercator projection via `Cart
 * Celestial coordinate reference lines (equator, ecliptic, and galactic plane)
 * Deep sky objects (selection)
 * The Sun, Moon, and planets
-* Astronomical data table with coordinates, elongations, magnitudes, distances, and constellation information.
+* Astronomical data with coordinates, elongations, magnitudes, distances, and constellation information.
   
 ## Requirements
 Requirements are listed in [requirements.txt](https://github.com/mrudzinski-py/celestial-map-mercator-projection/blob/main/requirements.txt)
