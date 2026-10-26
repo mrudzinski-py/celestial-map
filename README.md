@@ -98,7 +98,7 @@ Execute the main script to launch the application:
 * **[NumPy](https://numpy.org/)** - numerical calculations
 * **[Pandas](https://pandas.pydata.org/)** - used for loading, filtering, and processing stellar catalog data
 * **[Matplotlib](https://matplotlib.org/)** - visualization
-* **[Pillow (PIL fork)](https://pypi.org/project/pillow/)** - image processing.
+* **[Pillow (PIL fork)](https://pypi.org/project/pillow/)** - used for lunar images.
 
 The data files required to run this application are located in the `/assets` directory.
 
