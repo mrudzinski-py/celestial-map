@@ -21,11 +21,12 @@ Requirements are listed in [requirements.txt](https://github.com/mrudzinski-py/c
 
 ## Accuracy / Limitations
 This program is intended primarily for educational and visualization purposes and should not be considered a high-precision astrometric package.  
-The Mercator projection preserves local angles but introduces increasing scale and area distortion toward the celestial poles.
 
 >[!IMPORTANT]
 >The application layout is currently optimized for a screen resolution of **1920 × 1080**. Other resolutions have not been fully tested and may cause display or layout issues.
 
+The Mercator projection preserves local angles but introduces increasing scale and area distortion toward the celestial poles.  
+Midnight indicator is intended as an intuitive indication of the midnight sky, rather than a precise current meridian.  
 Moon phases: these are approximate, image-based phase classifications rather than exact times of the principal lunar phases.
 
 ## Installation & Setup (Windows)
