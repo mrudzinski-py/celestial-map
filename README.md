@@ -4,7 +4,7 @@
 
 # Celestial Map
 
-This script generates a nearly all-sky map using a Mercator projection via `Cartopy` and `Matplotlib`. Bounded between -75° and +75° declination, it visualizes roughly 96.6% of the celestial sphere. Stellar data are sourced from the `Yale Bright Star Catalogue`, with naked-eye stars plotted alongside the calculated positions of the Sun, Moon, and planets. Developed and tested on Windows with Python 3.12 at a screen resolution of 1920 × 1080.
+This script generates a nearly all-sky map using a Mercator projection via Cartopy and Matplotlib. Bounded between -75° and +75° declination, it visualizes roughly 96.6% of the celestial sphere. Stellar data are sourced from the Yale Bright Star Catalogue, with naked-eye stars plotted alongside the calculated positions of the Sun, Moon, and planets. Developed and tested on Windows with Python 3.12 at a screen resolution of 1920 × 1080.
 
 <img src="./assets/screenshot.png" alt="Python Celestial Map showing stars, constellations, planets, and celestial reference lines" width="1401" height="975">
 
@@ -26,7 +26,7 @@ This program is intended primarily for educational and visualization purposes an
 >The application layout is currently optimized for a screen resolution of **1920 × 1080**. Other resolutions have not been fully tested and may cause display or layout issues.
 
 The Mercator projection preserves local angles but introduces increasing scale and area distortion toward the celestial poles.  
-Midnight annotation is intended as an intuitive indication of the midnight sky, rather than a precise current meridian.  
+Midnight indicator (antisolar right ascension) is intended as an intuitive indication of the midnight sky, rather than a precise current meridian.  
 Moon phases: these are approximate, image-based phase classifications rather than exact times of the principal lunar phases.
 
 ## Installation & Setup (Windows)
@@ -78,7 +78,7 @@ Install all required libraries (such as Skyfield, Matplotlib, Astropy, and Carto
 
 > [!TIP]
 > Because **Cartopy** relies on C-libraries (like Proj and GEOS) for map projections, installing it via pip on Windows can sometimes throw compiler errors if the system lacks those libraries.
-> If you run into issues installing `cartopy` via pip, we recommend installing the pre-compiled binary wheel or using a
+> If you run into issues installing cartopy via pip, we recommend installing the pre-compiled binary wheel or using a
 > `conda` environment.
 
 ### Step 5: Run the Application
@@ -87,13 +87,13 @@ Execute the main script to launch the application:
 ```python main.py```
 
 > [!NOTE]  
-> On your very first launch, the `Skyfield` library will automatically download the planetary ephemeris file (`de421.bsp`) into your configured ephemeris folder. This download is roughly 16 MB and happens only once; subsequent launches will load the local file instantly.
+> On your very first launch, the Skyfield library will automatically download the planetary ephemeris file (de421.bsp) into your configured ephemeris folder. This download is roughly 16 MB and happens only once; subsequent launches will load the local file instantly.
 
 ## Acknowledgements & Data Credits
 
 **This project uses:**
 * **[Skyfield](https://rhodesmill.org/skyfield/)** – astronomical ephemeris and coordinate calculations.  
-  Special thanks to `Brandon Rhodes` and the `Skyfield` contributors for making professional-grade astronomical        calculations accessible through Python.
+  Special thanks to Brandon Rhodes and the Skyfield contributors for making professional-grade astronomical        calculations accessible through Python.
 * **[Astropy](https://www.astropy.org/)** – astronomical coordinate transformations
 * **[Cartopy](https://scitools.org.uk)** - celestial map projection and coordinate transformations for plotting.
 * **[NumPy](https://numpy.org/)** - numerical calculations
@@ -101,12 +101,12 @@ Execute the main script to launch the application:
 * **[Matplotlib](https://matplotlib.org/)** - visualization
 * **[Pillow (PIL fork)](https://pypi.org/project/pillow/)** - used for lunar images.
 
-The data files required to run this application are located in the `/assets` directory.
+The data files required to run this application are located in the **/assets** directory.
 
 * **Bright Star Catalogue (BSC5):** Hoffleit & Warren (1991), obtained from the [Centre de Données astronomiques de Strasbourg (CDS) / VizieR archive (Catalog V/50)](http://cdsarc.u-strasbg.fr/viz-bin/Cat?V/50).
 Provides the underlying coordinate, name, and magnitude metadata for the program's visible stars. This project has made use of the VizieR catalogue access tool, CDS, Strasbourg, France (DOI: [10.26093/cds/vizier](https://doi.org/10.26093/cds/vizier)).
 
-* **Constellation Boundaries:** Based on official data from the [International Astronomical Union (IAU)](https://iau.org), originally delimited by Eugène Delporte in 1930. The data ([The Constellations|IAU](https://iauarchive.eso.org/public/themes/constellations/)) was modified for this program by converting Right Ascension from HMS format (`HH MM SS.ssss`) to Decimal Hours (`HH.hhhh`), and redundant overlapping edge lines were removed to optimize real-time rendering. The IAU source material used for this file is provided under the [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) license.
+* **Constellation Boundaries:** Based on official data from the [International Astronomical Union (IAU)](https://iau.org), originally delimited by Eugène Delporte in 1930. The data ([The Constellations|IAU](https://iauarchive.eso.org/public/themes/constellations/)) was modified for this program by converting Right Ascension from HMS format (HH MM SS.ssss) to Decimal Hours (HH.hhhh), and redundant overlapping edge lines were removed to optimize real-time rendering. The IAU source material used for this file is provided under the [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) license.
 
 * **Constellation Line Data** are based on [ConstellationLines](https://github.com/MarcvdSluys/ConstellationLines)
 by Marc van der Sluys. Copyright © 2005–2023 Marc van der Sluys, [hemel.waarnemen.com](https://hemel.waarnemen.com/). 
