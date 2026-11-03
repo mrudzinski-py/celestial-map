@@ -107,6 +107,9 @@ The data files required to run this application are located in the **/assets** d
 Provides the underlying coordinate, name, and magnitude metadata for the program's visible stars. This project has made use of the VizieR catalogue access tool, CDS, Strasbourg, France (DOI: [10.26093/cds/vizier](https://doi.org/10.26093/cds/vizier)).
 
 * **Constellation Boundaries:** Based on official data from the [International Astronomical Union (IAU)](https://iau.org), originally delimited by Eugène Delporte in 1930. The data ([The Constellations|IAU](https://iauarchive.eso.org/public/themes/constellations/)) was modified for this program by converting Right Ascension from HMS format (HH MM SS.ssss) to Decimal Hours (HH.hhhh), and redundant overlapping edge lines were removed to optimize real-time rendering. The IAU source material used for this file is provided under the [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) license.
+> [!NOTE]
+> Apparently, the IAU website is currently undergoing modifications (new page: [The Constellations](https://www.iau.org/IAU/IAU/Astronomy-FAQs/Constellations.aspx#88)), rendering the links to files containing boundary coordinates inactive. The data utilized in the program were obtained from a page that was fully functional earlier this year (2026).
+
 
 * **Constellation Line Data** are based on [ConstellationLines](https://github.com/MarcvdSluys/ConstellationLines)
 by Marc van der Sluys. Copyright © 2005–2023 Marc van der Sluys, [hemel.waarnemen.com](https://hemel.waarnemen.com/). 
