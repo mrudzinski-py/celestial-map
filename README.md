@@ -79,7 +79,7 @@ Install all required libraries (such as Skyfield, Matplotlib, Astropy, and Carto
 > [!TIP]
 > Because **Cartopy** relies on C-libraries (like Proj and GEOS) for map projections, installing it via pip on Windows can sometimes throw compiler errors if the system lacks those libraries.
 > If you run into issues installing cartopy via pip, we recommend installing the pre-compiled binary wheel or using a
-> `conda` environment.
+> **Conda** environment.
 
 ### Step 5: Run the Application
 Execute the main script to launch the application:
@@ -132,6 +132,7 @@ The Python source code in this project is licensed under the  [MIT License](LICE
 The original third-party data files retain their
 respective licenses. In particular, ConstellationLines.dat is Copyright © 2005–2023 Marc van der Sluys and is licensed under
 CC BY-SA 4.0.  
+
 The IAU source material used for const_boundaries.txt is provided under CC BY 4.0.    
 See the Acknowledgements & Data Credits section above.
 
