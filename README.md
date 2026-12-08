@@ -1,8 +1,6 @@
 [![Python Compatibility](https://img.shields.io/badge/version-1.0-blue.svg)]()
 [![Python Compatibility](https://img.shields.io/badge/python-3.12%2B-orange.svg)](https://www.python.org/)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/mrudzinski-py/celestial-map/blob/main/LICENSE)
-[![GitHub Downloads (total)](https://img.shields.io/github/downloads/mrudzinski-py/celestial-map-unsigned/total.svg)]()
-
 
 # Celestial Map
 
