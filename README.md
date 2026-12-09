@@ -1,6 +1,6 @@
-[![Python Compatibility](https://img.shields.io/badge/version-1.0-blue.svg)]()
-[![Python Compatibility](https://img.shields.io/badge/python-3.12%2B-blue.svg)](https://www.python.org/)
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/mrudzinski-py/celestial-map/blob/main/LICENSE)
+[![Python Compatibility](https://img.shields.io/badge/version-1.0-blue.svg?style=flat-square)]()
+[![Python Compatibility](https://img.shields.io/badge/python-3.12%2B-blue.svg?style=flat-square)](https://www.python.org/)
+[![License](https://img.shields.io/badge/license-MIT-blue.svg?style=flat-square)](https://github.com/mrudzinski-py/celestial-map/blob/main/LICENSE)
 
 # Celestial Map
 
