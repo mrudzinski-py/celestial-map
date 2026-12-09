@@ -135,6 +135,3 @@ CC BY-SA 4.0.
 
 The IAU source material used for const_boundaries.txt is provided under CC BY 4.0.    
 See the Acknowledgements & Data Credits section above.
-
-
-  
