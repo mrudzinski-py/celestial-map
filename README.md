@@ -1,12 +1,12 @@
 [![Python Compatibility](https://img.shields.io/badge/version-1.0-blue.svg)]()
-[![Python Compatibility](https://img.shields.io/badge/python-3.12%2B-orange.svg)](https://www.python.org/)
-[![License](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/mrudzinski-py/celestial-map/blob/main/LICENSE)
+[![Python Compatibility](https://img.shields.io/badge/python-3.12%2B-blue.svg)](https://www.python.org/)
+[![License](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/mrudzinski-py/celestial-map/blob/main/LICENSE)
 
 # Celestial Map
 
 This script generates a nearly all-sky map using a Mercator projection via Cartopy and Matplotlib. Bounded between -75° and +75° declination, it visualizes roughly 96.6% of the celestial sphere. Stellar data are sourced from the Yale Bright Star Catalogue, with naked-eye stars plotted alongside the calculated positions of the Sun, Moon, and planets. Developed and tested on Windows with Python 3.12 at a screen resolution of 1920 × 1080.
 
-<img src="./assets/screenshot.png" alt="Python Celestial Map showing stars, constellations, planets, and celestial reference lines" width="1401" height="975">
+<img src="./assets/screenshot.png" alt="Python Celestial Map showing stars, constellations, planets, and celestial reference lines">
 
 ## Key Features Displayed:
 * Stars and constellations
