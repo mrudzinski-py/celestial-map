@@ -4,7 +4,7 @@
 
 # Celestial Map
 
-This script generates a nearly all-sky map using a Mercator projection via Cartopy and Matplotlib. Bounded between -75° and +75° declination, it visualizes roughly 96.6% of the celestial sphere. Stellar data are sourced from the Yale Bright Star Catalogue, with naked-eye stars plotted alongside the calculated positions of the Sun, Moon, and planets. Developed and tested on Windows with Python 3.12 at a screen resolution of 1920 × 1080.
+This script generates a nearly all-sky map using a Mercator projection via Cartopy and Matplotlib. Bounded between -75° and +75° declination, it visualizes roughly 96.6% of the celestial sphere. Stellar data are sourced from the Yale Bright Star Catalogue, with naked-eye stars (down to apparent magnitude +6.5) plotted alongside the calculated positions of the Sun, Moon, and planets. Developed and tested on Windows with Python 3.12 at a screen resolution of 1920 × 1080.
 
 <img src="./assets/screenshot.png" alt="Python Celestial Map showing stars, constellations, planets, and celestial reference lines">
 
