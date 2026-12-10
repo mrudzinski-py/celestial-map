@@ -124,7 +124,7 @@ during plotting.
   
 * **Milky Way Outline**: An approximate representation compiled by the author from multiple astronomical references.
 
-* **Deep Sky Objects:** This application uses a curated selection of prominent deep-sky objects from the Messier, NGC, and IC catalogs, compiled by the author from multiple astronomical references.
+* **Deep Sky Objects:** This application uses a curated selection of prominent deep-sky objects from the Messier, NGC, and IC catalogs, compiled from numerous astronomical references.
 
 ## License
 The Python source code in this project is licensed under the  [MIT License](LICENSE).
