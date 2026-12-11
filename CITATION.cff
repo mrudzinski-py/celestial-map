@@ -5,7 +5,7 @@ authors:
     given-names: "Maciej"
 repository-code: 'https://github.com/mrudzinski-py/celestial-map'
 title: "Celestial Map"
-abstract: "A Python tool for generating sky charts and plotting celestial coordinates, constellations, and deep-sky objects."
+abstract: "A Python tool for generating a sky chart and plotting celestial coordinates, constellations, and deep-sky objects."
 keywords:
   - astronomy
   - celestial-coordinates
@@ -15,7 +15,6 @@ keywords:
   - python
   - astropy
   - cartopy
-repository-code: "https://github.com"
 license: MIT
 version: 1.0
 date-released: 2026-12-10
