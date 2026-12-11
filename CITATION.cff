@@ -3,7 +3,8 @@ message: "If you use this software, please cite it as below."
 authors:
   - family-names: "Rudzinski"
     given-names: "Maciej"
+repository-code: 'https://github.com/mrudzinski-py/celestial-map'
 title: "Celestial Map"
+license: MIT
 version: 1.0.0
 date-released: 2026-12-10
-url: "https://github.com"
