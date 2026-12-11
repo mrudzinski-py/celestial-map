@@ -93,7 +93,6 @@ Execute the main script to launch the application:
 
 **This project uses:**
 * **[Skyfield](https://rhodesmill.org/skyfield/)** – astronomical ephemeris and coordinate calculations.  
-  Special thanks to Brandon Rhodes and the Skyfield contributors for making professional-grade astronomical        calculations accessible through Python.
 * **[Astropy](https://www.astropy.org/)** – astronomical coordinate transformations
 * **[Cartopy](https://scitools.org.uk)** - celestial map projection and coordinate transformations for plotting.
 * **[NumPy](https://numpy.org/)** - numerical calculations
