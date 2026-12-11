@@ -92,7 +92,7 @@ Execute the main script to launch the application:
 ## Acknowledgements & Data Credits
 
 **This project uses:**
-* **[Skyfield](https://rhodesmill.org/skyfield/)** – astronomical ephemeris and coordinate calculations.  
+* **[Skyfield](https://rhodesmill.org/skyfield/)** – Python library by Brandon Rhodes and contributors for ephemeris, apparent sizes, and coordinate calculations.
 * **[Astropy](https://www.astropy.org/)** – astronomical coordinate transformations
 * **[Cartopy](https://scitools.org.uk)** - celestial map projection and coordinate transformations for plotting.
 * **[NumPy](https://numpy.org/)** - numerical calculations
