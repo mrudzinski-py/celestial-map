@@ -92,13 +92,13 @@ Execute the main script to launch the application:
 ## Acknowledgements & Data Credits
 
 **This project uses:**
-* **[Skyfield](https://rhodesmill.org/skyfield/)** – Python library by Brandon Rhodes and contributors for ephemeris, apparent sizes, and coordinate calculations.
+* **[Skyfield](https://rhodesmill.org/skyfield/)** – Python library by Brandon Rhodes and contributors for ephemeris, apparent sizes, and coordinate calculations
 * **[Astropy](https://www.astropy.org/)** – astronomical coordinate transformations
-* **[Cartopy](https://scitools.org.uk)** - celestial map projection and coordinate transformations for plotting.
+* **[Cartopy](https://scitools.org.uk)** - celestial map projection and coordinate transformations for plotting
 * **[NumPy](https://numpy.org/)** - numerical calculations
 * **[Pandas](https://pandas.pydata.org/)** - used for loading, filtering, and processing stellar catalog data
 * **[Matplotlib](https://matplotlib.org/)** - visualization
-* **[Pillow (PIL fork)](https://pypi.org/project/pillow/)** - used for lunar images.
+* **[Pillow (PIL fork)](https://pypi.org/project/pillow/)** - used for lunar images
 
 The data files required to run this application are located in the **/assets** directory.
 
