@@ -1,0 +1,29 @@
+# This CITATION.cff file was generated with cffinit.
+# Visit https://bit.ly/cffinit to generate yours today!
+
+cff-version: 1.2.0
+title: Celestial Map
+message: >-
+  If you use this software, please cite it using the
+  metadata from this file.
+type: software
+authors:
+  - given-names: Maciej
+    family-names: Rudzinski
+repository-code: 'https://github.com/mrudzinski-py/celestial-map'
+abstract: >-
+  A Python tool for generating a sky chart and plotting
+  celestial coordinates, constellations, and deep-sky
+  objects
+keywords:
+  - astronomy
+  - celestial-coordinates
+  - sky-chart
+  - skyfield
+  - cartography
+  - python
+  - astropy
+  - cartopy
+license: MIT
+version: '1.0'
+date-released: '2026-12-10'
