@@ -1,3 +1,4 @@
+[![GitHub release](https://shields.io/badge/release-v1.0.0-blue.svg?style=flat-square)](https://github.com/mrudzinski-py/celestial-map/releases)
 [![Python Compatibility](https://img.shields.io/badge/python-3.12%2B-blue.svg?style=flat-square)](https://www.python.org/)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg?style=flat-square)](https://github.com/mrudzinski-py/celestial-map/blob/main/LICENSE)
 
