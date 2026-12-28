@@ -941,7 +941,7 @@ def plot_dsos(ax, filename, sky_color, transform):
     }
 
     galaxy_marker = mpath.Path.unit_circle().transformed(
-        Affine2D().scale(1.0, 0.85 * 0.60)
+        Affine2D().scale(1.0, 0.51)
     )
 
     try:
@@ -992,7 +992,7 @@ def plot_dsos(ax, filename, sky_color, transform):
 
                 x = -ra * 15
 
-                if dso_tp == "GLX":  # Galaxy
+                if dso_tp == "GLX":
                     ax.plot(
                         x,
                         dec,
@@ -1006,28 +1006,50 @@ def plot_dsos(ax, filename, sky_color, transform):
                         transform=transform,
                     )
 
-                elif dso_tp == "PN":  # Planetary nebula
-                    ax.plot(
+                elif dso_tp == "PN":
+
+                    def make_planetary_nebula_marker(
+                        inner_r=0.55, outer_r=1.0
+                    ):
+                        """Circle of radius inner_r with 4 ticks extending to outer_r."""
+                        circle = mpath.Path.unit_circle()
+                        verts = [circle.vertices * inner_r]
+                        codes = [circle.codes]
+
+                        ticks = np.array(
+                            [
+                                [0.0, inner_r],
+                                [0.0, outer_r],
+                                [0.0, -inner_r],
+                                [0.0, -outer_r],
+                                [-inner_r, 0.0],
+                                [-outer_r, 0.0],
+                                [inner_r, 0.0],
+                                [outer_r, 0.0],
+                            ]
+                        )
+                        tick_codes = [mpath.Path.MOVETO, mpath.Path.LINETO] * 4
+
+                        verts.append(ticks)
+                        codes.append(tick_codes)
+                        return mpath.Path(
+                            np.vstack(verts), np.concatenate(codes)
+                        )
+
+                    pn_marker = make_planetary_nebula_marker()
+
+                    lines = ax.plot(
                         x,
                         dec,
-                        marker="+",
-                        ms=11,
-                        mew=0.5,
-                        color=ds_color,
-                        alpha=0.9,
-                        zorder=9,
-                        transform=transform,
-                    )
-                    ax.plot(
-                        x,
-                        dec,
-                        marker="o",
+                        marker=pn_marker,
                         mfc=sky_color,
-                        ms=6,
+                        ms=11,
                         mec=ds_color,
                         mew=0.5,
+                        linestyle="None",
                         alpha=0.9,
                         zorder=9,
+                        clip_on=True,
                         transform=transform,
                     )
 
@@ -1774,7 +1796,7 @@ def main():
     t = ts.now()
 
     # Set time manually if desired
-    # t = ts.utc(2026, 10, 5, 22, 51, 32)
+    # t = ts.utc(2026,12, 16, 0, 40, 0)
 
     J2000 = ts.tt(2000, 1, 1, 12, 0, 0)
 
